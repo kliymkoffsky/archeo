@@ -1,0 +1,41 @@
+{
+  "title": "Dzwonowo",
+  "subtitle": "Greater Poland · The proposed market comes from a published town model. The outline here is approximate to tens of metres. No individual spot identifies a house.",
+  "credit": "GUGiK / PZGiK, Poland · July 2010 and undated imagery · 1 m terrain model",
+  "posts": [
+    "Where would you put a market square in this field?\n\nThe red outline is a proposal, about 69 m across. Compare the rows of dark patches in the July 2010 photo with the same ground in another survey. They almost disappear.\n\nDzwonowo, Poland · GUGiK",
+    "The proposed square sits beside a rise. From the middle of the sketch, the ground climbs 7 m over 70 m to the east. The terrain describes the setting, not the street plan.\n\nDzwonowo · GUGiK, Poland · Tilted view 2.1× height, profile 2×."
+  ],
+  "labels": {
+    "wide": [
+      "A market in a field?",
+      "Drag the circle to reveal the ground beneath the crops. The broken square shows one proposed market layout, about 69 m across. The modern track cuts through it.",
+      "A circular terrain window and a broken square on an aerial photograph of fields."
+    ],
+    "detail": [
+      "Find the rows.",
+      "On 8 July 2010, dark patches appeared in short rows across several fields. Look at the top five circles, then switch to the next view.",
+      "Eleven marked patches in three groups on the July crop."
+    ],
+    "compare": [
+      "Same ground, different crops",
+      "The circles have not moved. The patches are harder to see here. The flight date is unknown, and moisture or cultivation can change the pattern.",
+      "Same view and same eleven circles on an undated mosaic."
+    ],
+    "relief": [
+      "Where the land rises",
+      "The proposed market lies west of the higher ground. White contours are 1 m apart in elevation, with heavier lines every 5 m.",
+      "Elevated ground east of the proposed square."
+    ],
+    "angle": [
+      "Across the slope",
+      "From the southeast, the rise sits on the right. The outline follows the terrain at 2.1× vertical scale.",
+      "Oblique view showing the track across the proposed market and the slope beside it."
+    ],
+    "section": [
+      "7 m up in 70 m",
+      "East from the centre of the sketch the land rises from 82.60 m to 89.60 m. White ticks are 10 m apart. Height is doubled.",
+      "Red profile rising above a horizontal ruler to the east."
+    ]
+  }
+}

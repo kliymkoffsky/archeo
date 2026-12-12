@@ -1,0 +1,187 @@
+{
+  "sensitivity": "public",
+  "meta": {
+    "credit": "GUGiK, Poland. RGB 1374145 and NMT 703361. Derived graphics by archeo.",
+    "map": "https://www.google.com/maps/search/?api=1&query=54.0239592%2C21.0155735",
+    "photo": "https://opendata.geoportal.gov.pl/ortofotomapa/81423/81423_1374145_N-34-67-C-c-3-1.tif",
+    "model": "https://opendata.geoportal.gov.pl/NumDaneWys/NMT/65516/65516_703361_N-34-67-C-c-3-1.asc",
+    "dates": [
+      "2024-07-10",
+      "2016-10-27"
+    ],
+    "boundsEN": [
+      631810.5,
+      686020.5,
+      632210.5,
+      686420.5
+    ],
+    "crs": "EPSG:2180 / E,N",
+    "vertical": "PL-KRON86-NH",
+    "terrainMetres": 1,
+    "photoMetres": 0.25,
+    "photoHash": "2c73a4217502a700eb7845ce53552f1dd117039332a22c19e13698526884ac0c",
+    "gridHash": "184855c0c2b02e4a36bd169ae8ea5839f6eba5e722d74d3deb7807c49b5b423b",
+    "scene": "8169e1e9e19e0715be09070f02691b91771f0615228587da554948dff87d5472"
+  },
+  "frames": [
+    {
+      "mode": "wide",
+      "cam": {
+        "center": [
+          218,
+          160
+        ],
+        "width": 301,
+        "pitch": 90,
+        "exaggeration": 1
+      },
+      "file": "images/01-wide.jpg",
+      "clean": "clean/01-wide.jpg",
+      "sha256": "3afcbd12b12b88d244804df6da84515fd7fc6b83dd84aaa4b2361f7aed081bae",
+      "cleanSha256": "16cc46fde0aeeddcd5b5b6df1a04f6d4dbb457a3a99abb6c81822141f531bac4",
+      "overlay": "6dd423531c1e6b19eb341368ffb5893d4a3eccd1db547e099fe895e3eb61aaaf",
+      "pin": [
+        702.6578073089701,
+        540.1993355481727
+      ]
+    },
+    {
+      "mode": "residual",
+      "cam": {
+        "center": [
+          211,
+          151
+        ],
+        "width": 179,
+        "pitch": 90,
+        "exaggeration": 1
+      },
+      "file": "images/02-residual.jpg",
+      "clean": "clean/02-residual.jpg",
+      "sha256": "c3272f32bf0c240a1001e8a33cc6d24a2378bf1f1b8fe2fb2164fdc20e25317b",
+      "cleanSha256": "8fbfcb5eb999e317a413985b93881b778d037c49e87b75a72f87eb4e9ec1f723",
+      "overlay": "18726866f07d32d22b438282cc91b94666be15c45384b283dd54b08ecf2eeeb9",
+      "pin": [
+        638.5474860335196,
+        589.9441340782123
+      ]
+    },
+    {
+      "mode": "detail",
+      "cam": {
+        "center": [
+          211,
+          151
+        ],
+        "width": 179,
+        "pitch": 90,
+        "exaggeration": 1
+      },
+      "file": "images/03-detail.jpg",
+      "clean": "clean/03-detail.jpg",
+      "sha256": "377e8231c1f84cdd99ed393082290f04d839b8d45f021aa1f2e80dab09b2189c",
+      "cleanSha256": "033bfe37f43a64e8bc6a6967b9286628b987fa55c78e708981415525f05500ae",
+      "overlay": "18726866f07d32d22b438282cc91b94666be15c45384b283dd54b08ecf2eeeb9",
+      "pin": [
+        638.5474860335196,
+        589.9441340782123
+      ]
+    },
+    {
+      "mode": "relief",
+      "cam": {
+        "center": [
+          218,
+          160
+        ],
+        "width": 301,
+        "pitch": 90,
+        "exaggeration": 1
+      },
+      "file": "images/04-relief.jpg",
+      "clean": "clean/04-relief.jpg",
+      "sha256": "5edf09e288226d2a85a3785994959b9ae790afd3bdac8c9a8fa45e5dbdb9a7fd",
+      "cleanSha256": "e00b58d0e4f1cc83c7511db3d6ccdc9f47d3671ddbc6c4c6e3144cb9fb1b5554",
+      "overlay": "2be8e680b307ba2a012ee7079bfa5eff600196b5524059bfe7805974887c1c72",
+      "pin": [
+        702.6578073089701,
+        540.1993355481727
+      ]
+    },
+    {
+      "mode": "angle",
+      "cam": {
+        "center": [
+          204,
+          182
+        ],
+        "width": 193,
+        "pitch": 35,
+        "exaggeration": 2.1,
+        "rotation": 37
+      },
+      "file": "images/05-angle.jpg",
+      "clean": "clean/05-angle.jpg",
+      "sha256": "94ba3260a13d64cbf5517570dfe29b7b41013053107154f96a5b0e6e15a85a45",
+      "cleanSha256": "f4c7421090457e5b9c60bcb94e3276c996c23129e7198e94f320b11b5a6406f4",
+      "overlay": "6d04d1522fde03e87a65c9852f9de91a570cc24f3c6fc26a469f15934493ff04",
+      "pin": [
+        938.089175595547,
+        354.6878023933657
+      ]
+    },
+    {
+      "mode": "section",
+      "cam": {
+        "center": [
+          222,
+          150
+        ],
+        "width": 166,
+        "pitch": 34,
+        "exaggeration": 2
+      },
+      "file": "images/06-section.jpg",
+      "clean": "clean/06-section.jpg",
+      "sha256": "4ad8e3ce8f6cd420138d0504ef9a1682e3a52f85b13e93ac54ff6323005f081e",
+      "cleanSha256": "2a8048acea9934485a8662f9614b5b78fb507826dfb3f29f859e7a2123469e10",
+      "overlay": "c2a21edd3f09cbf8e6d8183d54c1b6cda5a7d711b8bf35006eeada0016f53b77",
+      "pin": [
+        498.7951807228916,
+        513.818819863724
+      ]
+    }
+  ],
+  "lens": {
+    "x": 0.4767441860465116,
+    "y": 0.45514950166112955,
+    "radius": 0.21262458471760798,
+    "marked": "823ca0aa905213e907706a08de06ea68059bda8a3d30c308b4bc9e8bd71d8ee5",
+    "plain": "3954148c53ed96b9e8389c6f6dc031f31568259fbbb56855dd39c10a419b125b"
+  },
+  "section": [
+    [
+      185,
+      150
+    ],
+    [
+      265,
+      150
+    ]
+  ],
+  "rawEnds": [
+    102.76,
+    89.98
+  ],
+  "frame": [
+    1800,
+    1200
+  ],
+  "processing": "Ortho and grid aligned on 1 m cells. White contours on a mixture of 1.25 m and 3.6 m Gaussian smoothing (68:32), every metre, heavier at 5. Cutaway: relative relief, same scale as surrounding photo. Residual: binomial-smoothed grid minus 12 m sigma Gaussian background with fine-scale texture, pale positive. In Ryn’s paired close-ups the fading strokes sit 48 pixels off the trace to expose the ground. Orthographic, grid north up except angle view, rotated clockwise by camera rotation. Tilt in degrees above horizontal. Profile samples use original terrain cells, 1 m apart, ticks every 10 m. Marked and unmarked views share projection.",
+  "renderers": {
+    "fieldbook.cjs": "7cfd4baaffea7083ae6233087176cd46c5d78f11da00ce534099daf14e47ca6e",
+    "render.cjs": "c95a5b1be93e65f62a0a535de088422ad77ee7dc513a82ac564e1465f8fc9ae9",
+    "contours.cjs": "cfd3c3b24a08f64b841bed54200cb6f7e7d81554f66d693b040f2f19556a0da2",
+    "study.cjs": "a0348d67dcf6664af73c5d5c26c2c973f91b0fe6e576f6288f040c1a30c7be7b"
+  }
+}

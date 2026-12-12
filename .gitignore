@@ -1,0 +1,9 @@
+.DS_Store
+node_modules/
+*.log
+Google-Maps-source.png
+/archeo-images.zip
+/archeo-fieldbooks.zip
+/castrum-ryn-post.zip
+/entries/001-castrum-ryn/castrum-ryn.jpg
+/comparison.jpg

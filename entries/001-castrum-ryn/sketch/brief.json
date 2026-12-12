@@ -1,0 +1,172 @@
+{
+  "schemaVersion": "1.0",
+  "title": "Castrum Ryn, in outline",
+  "researchQuestion": "How might a compact castle read on this hillside in a single sketch?",
+  "subject": {
+    "kind": "building",
+    "name": "Castrum Ryn",
+    "place": "Ryn Reszelski, Warmia",
+    "timeSlice": "1351",
+    "state": "in use, imagined",
+    "viewpoint": "Oblique over the present field",
+    "intendedUse": "One social image concept",
+    "disclosure": "public"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "CDW II 170, p. 171, two grants near Ryn",
+      "url": "https://prussia.online/Data/Book/co/codex-diplomaticus-warmiensis-2/02.%20Codex%20Diplomaticus%20Warmiensis.%20Bd.%20II%20%281864%29%20Google%2C%20OCR.pdf",
+      "authority": "primary-indirect",
+      "originFamilyId": "1351 charter",
+      "licenseOrUseBasis": "Chronology only",
+      "roles": [
+        "1351 charter"
+      ],
+      "accessedAt": "2026-12-12",
+      "pdfPage": 214
+    },
+    {
+      "id": "S2",
+      "citation": "GUGiK RGB 1374145, NMT 703361. Local derived view, see castle.json.",
+      "url": "studies/red-thread/castle.json",
+      "authority": "primary-direct",
+      "originFamilyId": "Modern topography",
+      "licenseOrUseBasis": "GUGiK public reuse of ortho and terrain; derived reference, not a Google capture",
+      "roles": [
+        "Modern topography"
+      ],
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "S3",
+      "citation": "University of Gdańsk, Barczewko (1325–54)",
+      "url": "https://barczewko.ug.edu.pl/historia/",
+      "authority": "analogy",
+      "originFamilyId": "Contemporary Warmian town and separate guardhouse, not a plan for Ryn",
+      "licenseOrUseBasis": "Context only, no images used",
+      "roles": [
+        "Contemporary Warmian town and separate guardhouse, not a plan for Ryn"
+      ],
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "visualDecisions": [
+    {
+      "id": "V1",
+      "element": "Landscape",
+      "depiction": "Keep the modern field and trees",
+      "status": "documented",
+      "sourceIds": [
+        "S2"
+      ],
+      "rationale": "Modern composition only",
+      "alternatives": [],
+      "impact": "high",
+      "uncertaintyTreatment": "not-applicable",
+      "promptClause": "Keep the modern field and trees",
+      "inspectionCheck": "Keep the modern field and trees"
+    },
+    {
+      "id": "V2",
+      "element": "Castle and location",
+      "depiction": "Timber tower, hall and palisade on meadow",
+      "status": "illustrative",
+      "sourceIds": [
+        "S1",
+        "S2",
+        "S3"
+      ],
+      "rationale": "Visually suggest a castle without asserting its plan. The contemporary regional comparison does not fix construction.",
+      "alternatives": [
+        "Different site, scale, materials or no castle in this clearing"
+      ],
+      "impact": "high",
+      "uncertaintyTreatment": "single-main-with-disclosure",
+      "promptClause": "Timber tower, hall and palisade on meadow",
+      "inspectionCheck": "Timber tower, hall and palisade on meadow"
+    }
+  ],
+  "negativeConstraints": [
+    {
+      "constraint": "No fantasy spires or heraldry",
+      "reason": "No evidence for such ornament",
+      "sourceIds": [
+        "S1"
+      ]
+    }
+  ],
+  "prompt": {
+    "useCase": "historical-scene",
+    "assetType": "Editorial sketch",
+    "primaryRequest": "How might a compact castle read on this hillside in a single sketch?",
+    "structuralAnchors": [
+      "Existing field"
+    ],
+    "culturalMaterialDetails": [
+      "Illustrative timber"
+    ],
+    "sceneAndEnvironment": [
+      "Modern meadow"
+    ],
+    "composition": "Oblique, full bleed",
+    "lightingAndMood": "Quiet natural light",
+    "constraints": [
+      "Ink only for buildings"
+    ],
+    "avoid": [
+      "Text and grid"
+    ],
+    "finalPrompt": "Use case: historical-scene, editorial illustration. Edit target: image 1, an oblique aerial view of a hillside in Warmia. Make ONE striking but very understated archaeology image about the lost Castrum Ryn around 1351. Keep this exact modern landscape and camera composition, clearing and tree patterns across the entire frame. Remove the entire existing red grid and red chevron. In the middle grassy clearing suggest what once might have stood there with a single exquisite hand-drawn architectural pen sketch IN PERSPECTIVE directly on the grass, seen from above at the angle of the terrain. A modest compact medieval timber castle: one tall square timber gate tower with a steep simple hipped shingle roof, one lower gabled hall and a sparse irregular timber palisade enclosing a small courtyard. Echo the original two diagonals in the footprint. A legible, graceful silhouette, about 42 percent of the image width. Draw with confident thin warm ivory ink strokes, with an occasional broken line, very sparse fine hatching and just ONE delicate vermilion accent along a short edge at the foot of the drawing. The land and trees remain visible through the drawing. Let a few unfinished pen strokes breathe away. It should feel like an architect drew a ghost of the building over a quiet, rich muted woodland aerial photograph. Deep moss greens, warm grass, real photographic texture. No solid or photoreal building, no cast shadow from the sketch, no fantasy turrets or flags, people, ornaments, labels, text, arrows, icons, frames, grid or map UI. Full bleed landscape format."
+  },
+  "review": {
+    "anachronismChecks": [
+      "No fantasy towers"
+    ],
+    "geometryChecks": [
+      "Overlay sits on field"
+    ],
+    "culturalChecks": [
+      "No invented insignia"
+    ],
+    "unresolvedHighImpact": [
+      "V2"
+    ],
+    "variantPolicy": "decision-specific",
+    "outputChecked": true,
+    "remainingIssues": [
+      "The generated landscape reinterprets the aerial texture. The depicted site, scale and buildings are imagined, not survey geometry."
+    ],
+    "expertReview": {
+      "status": "not-requested",
+      "reviewerRole": "",
+      "notes": ""
+    },
+    "notes": "One hipped tower, gabled hall and timber enclosure in the field. No grid, typography or fantasy symbols. The sketch is more detailed at the roof than at its edges."
+  },
+  "generation": {
+    "tool": "Built-in image_gen",
+    "generatedAt": "2026-12-12",
+    "outputPath": "entries/001-castrum-ryn/sketch/ryn.png",
+    "promptVersion": "1",
+    "referenceImages": [
+      {
+        "pathOrUrl": "studies/red-thread/castle-aerial.jpg",
+        "role": "edit target",
+        "licenseOrUseBasis": "GUGiK public reuse of ortho and terrain; derived reference, not a Google capture"
+      }
+    ],
+    "sha256": "a8e2db4cdd4997977888898e7d90a110bffd8368db24b352f20c75845b80aa28"
+  },
+  "caption": {
+    "label": "Illustrative reconstruction",
+    "summary": "Castrum Ryn in 1351, imagined over a present-day hillside. Aerial and terrain reference: GUGiK, Poland.",
+    "uncertaintyStatement": "The castle is documented, but its appearance and exact site are unknown.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S3"
+    ]
+  },
+  "localReferenceBase": "archeo repository root"
+}

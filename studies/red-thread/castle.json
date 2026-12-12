@@ -1,0 +1,126 @@
+{
+  "sensitivity": "public",
+  "source": {
+    "manifest": "series/manifest.json",
+    "photo": "https://opendata.geoportal.gov.pl/ortofotomapa/81423/81423_1374145_N-34-67-C-c-3-1.tif",
+    "model": "https://opendata.geoportal.gov.pl/NumDaneWys/NMT/65516/65516_703361_N-34-67-C-c-3-1.asc",
+    "resolutionM": [
+      0.25,
+      1
+    ],
+    "dates": [
+      "2024-07-10",
+      "2016-10-27"
+    ],
+    "cropPhotoPixels": [
+      3560,
+      7392,
+      1600,
+      1600
+    ],
+    "cropTerrainCells": [
+      891,
+      1848,
+      400,
+      400
+    ],
+    "pixelConvention": "Zero-based cell centres in scene.json, first at E631811 N686420 in EPSG:2180. x east and y south.",
+    "river": "Valley trace follows the low part of the survey model with a visual cross-check against the Ryn stream, © OpenStreetMap contributors (ODbL), way 203158659. Approximate, no surveyed banks.",
+    "measurement": {
+      "start": [
+        185,
+        150
+      ],
+      "end": [
+        265,
+        150
+      ],
+      "rawMetres": [
+        102.76,
+        89.98
+      ],
+      "median5x5Metres": [
+        102.7,
+        90
+      ],
+      "interpretation": "Present relief on a selected section. No inference of historical surface or ditch depth."
+    },
+    "credit": "GUGiK, Poland. RGB 1374145 and NMT 703361. Derived graphics by archeo.",
+    "lines": "1 m contours, major at 5 m. Tapered lines point downhill. The open vermilion band is an undated interpretation with bars at 10 m plan intervals. Only the approximate stream trace receives two passes of corner smoothing.",
+    "boundsEN": [
+      631810.5,
+      686020.5,
+      632210.5,
+      686420.5
+    ],
+    "symbol": "Tabler building-castle via Iconify, MIT licence in assets/LICENSE-Tabler.txt.",
+    "map": "https://www.google.com/maps/search/?api=1&query=54.0239592%2C21.0155735"
+  },
+  "files": [
+    {
+      "file": "castle-relief.jpg",
+      "hash": "f377d5b8a7164da685b4e1f4bfe744e3ff9097fcabaa8e1c1af7b50cce7ef70f"
+    },
+    {
+      "file": "castle-aerial.jpg",
+      "hash": "b9f7e58b22eb5edb46291597c6f338e9e37a6ad785dd9550d065d4df3b5c8aad"
+    }
+  ],
+  "cam": {
+    "center": [
+      210,
+      152
+    ],
+    "span": 128,
+    "rotation": 190,
+    "pitch": 26,
+    "corner": 1.75,
+    "step": 16,
+    "focus": [
+      210,
+      150
+    ]
+  },
+  "grid": "184855c0c2b02e4a36bd169ae8ea5839f6eba5e722d74d3deb7807c49b5b423b",
+  "photo": "2c73a4217502a700eb7845ce53552f1dd117039332a22c19e13698526884ac0c",
+  "scene": "8169e1e9e19e0715be09070f02691b91771f0615228587da554948dff87d5472",
+  "renderer": "a0348d67dcf6664af73c5d5c26c2c973f91b0fe6e576f6288f040c1a30c7be7b",
+  "frame": [
+    1800,
+    1200
+  ],
+  "type": "derived-visualization",
+  "heightFactor": 1,
+  "strokePx": 5.3,
+  "method": "Orthographic. Rotation clockwise in raster coordinates; pitch above horizontal. Ground smoothed with 1.25 m and 3.6 m Gaussian kernels, mixed 68:32. 1.75 m corner trims in ink only. Grid follows local axes, not a feature. No labels or markers.",
+  "loader": "c95a5b1be93e65f62a0a535de088422ad77ee7dc513a82ac564e1465f8fc9ae9",
+  "sharp": "0.35.6",
+  "trace": [
+    [
+      208,
+      105.6
+    ],
+    [
+      185,
+      150
+    ],
+    [
+      249.2,
+      194.4
+    ]
+  ],
+  "screen": [
+    [
+      814.3922821257962,
+      851.1596324259461
+    ],
+    [
+      1241.337620671472,
+      604.5856946886348
+    ],
+    [
+      460.6624520859278,
+      382.59110851906365
+    ]
+  ]
+}

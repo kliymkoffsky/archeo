@@ -1,0 +1,407 @@
+{
+  "files": [
+    {
+      "file": "01-fusion.jpg",
+      "sha256": "3b0518c02aab6573401fd30534e6b30f598b8260c27fb5eb295a1b2b997f5811",
+      "pin": [
+        729.2035398230089,
+        648.9675516224189
+      ],
+      "overlayHash": "edb7c9e5df8fc82039f3972c463bbb446fb0aa73c2af158ff165f73c3ba87ad7"
+    },
+    {
+      "file": "02-relief.jpg",
+      "sha256": "4c1db93fc2692412974a4c3559f4bc6cbf53e1753d862fd02cc42d25e104508e",
+      "pin": [
+        729.2035398230089,
+        648.9675516224189
+      ],
+      "overlayHash": "edb7c9e5df8fc82039f3972c463bbb446fb0aa73c2af158ff165f73c3ba87ad7"
+    },
+    {
+      "file": "03-detail.jpg",
+      "sha256": "577e06efacb0c849ceddfadf1fdece27d773f6a07dd994341da2e44047097abe",
+      "pin": [
+        529.2307692307693,
+        652.3076923076923
+      ],
+      "overlayHash": "1ff629b64774d3b0fbb06b70b11c5e3dcd971e60bb38e6a0525c96e74228ee57"
+    },
+    {
+      "file": "04-angle.jpg",
+      "sha256": "7cd4736e1b1d66a72146a689b265ac482af56d4ec2f6f01e5332ef7374890d90",
+      "pin": [
+        858.940754616212,
+        534.6816617573328
+      ],
+      "overlayHash": "f905bf2f8ada06f428a21ffbad18cd0d153499a79f75154778e7a60c60a84d7d"
+    }
+  ],
+  "pixels": [
+    1600,
+    1600
+  ],
+  "sensitivity": "public",
+  "source": {
+    "manifest": "series/manifest.json",
+    "photo": "https://opendata.geoportal.gov.pl/ortofotomapa/81423/81423_1374145_N-34-67-C-c-3-1.tif",
+    "model": "https://opendata.geoportal.gov.pl/NumDaneWys/NMT/65516/65516_703361_N-34-67-C-c-3-1.asc",
+    "resolutionM": [
+      0.25,
+      1
+    ],
+    "dates": [
+      "2024-07-10",
+      "2016-10-27"
+    ],
+    "cropPhotoPixels": [
+      3560,
+      7392,
+      1600,
+      1600
+    ],
+    "cropTerrainCells": [
+      891,
+      1848,
+      400,
+      400
+    ],
+    "pixelConvention": "Zero-based cell centres in scene.json, first at E631811 N686420 in EPSG:2180. x east and y south.",
+    "river": "Valley trace follows the low part of the survey model with a visual cross-check against the Ryn stream, © OpenStreetMap contributors (ODbL), way 203158659. Approximate, no surveyed banks.",
+    "measurement": {
+      "start": [
+        185,
+        150
+      ],
+      "end": [
+        265,
+        150
+      ],
+      "rawMetres": [
+        102.76,
+        89.98
+      ],
+      "median5x5Metres": [
+        102.7,
+        90
+      ],
+      "interpretation": "Present relief on a selected section. No inference of historical surface or ditch depth."
+    },
+    "credit": "GUGiK, Poland. RGB 1374145 and NMT 703361. Derived graphics by archeo.",
+    "lines": "1 m contours, major at 5 m. Tapered lines point downhill. The open vermilion band is an undated interpretation with bars at 10 m plan intervals. Only the approximate stream trace receives two passes of corner smoothing.",
+    "boundsEN": [
+      631810.5,
+      686020.5,
+      632210.5,
+      686420.5
+    ],
+    "symbol": "Tabler building-castle via Iconify, MIT licence in assets/LICENSE-Tabler.txt.",
+    "map": "https://www.google.com/maps/search/?api=1&query=54.0239592%2C21.0155735"
+  },
+  "processing": "Photo texture weights 67%, 12%, 81% and 53% before hillshading. 1 m contours, heavier at 5 m. Tapered lines show steep slopes. Orange denotes a hypothesis, blue a valley where present. Marked ribbon widths are symbolic. No subsurface geometry.",
+  "angle": {
+    "view": "Looking northwest from the southeast, orthographic oblique. No subsurface geometry.",
+    "verticalExaggeration": 2.35
+  },
+  "symbol": "b5721ba5eb08f71b1dbbd1b1e0ac31d395f0062f814cd9a9ac5468f7484ee949",
+  "scene": {
+    "name": "Castrum Ryn",
+    "size": 400,
+    "metresPerCell": 1,
+    "photoScale": 4,
+    "orthoHash": "2c73a4217502a700eb7845ce53552f1dd117039332a22c19e13698526884ac0c",
+    "gridHash": "184855c0c2b02e4a36bd169ae8ea5839f6eba5e722d74d3deb7807c49b5b423b",
+    "pin": [
+      185,
+      150
+    ],
+    "trace": [
+      [
+        208,
+        105.6
+      ],
+      [
+        185,
+        150
+      ],
+      [
+        249.2,
+        194.4
+      ]
+    ],
+    "valley": [
+      [
+        236,
+        0
+      ],
+      [
+        237,
+        7
+      ],
+      [
+        233,
+        14
+      ],
+      [
+        233,
+        24
+      ],
+      [
+        229,
+        28
+      ],
+      [
+        229,
+        32
+      ],
+      [
+        233,
+        39
+      ],
+      [
+        245,
+        52
+      ],
+      [
+        254,
+        55
+      ],
+      [
+        260,
+        64
+      ],
+      [
+        265,
+        66
+      ],
+      [
+        270,
+        65
+      ],
+      [
+        276,
+        59
+      ],
+      [
+        283,
+        57
+      ],
+      [
+        290,
+        59
+      ],
+      [
+        295,
+        64
+      ],
+      [
+        302,
+        88
+      ],
+      [
+        302,
+        99
+      ],
+      [
+        296,
+        117
+      ],
+      [
+        289,
+        128
+      ],
+      [
+        276,
+        145
+      ],
+      [
+        267,
+        152
+      ],
+      [
+        262,
+        160
+      ],
+      [
+        264,
+        167
+      ],
+      [
+        269,
+        177
+      ],
+      [
+        269,
+        185
+      ],
+      [
+        265,
+        193
+      ],
+      [
+        258,
+        208
+      ],
+      [
+        249,
+        217
+      ],
+      [
+        247,
+        224
+      ],
+      [
+        250,
+        235
+      ],
+      [
+        247,
+        245
+      ],
+      [
+        239,
+        250
+      ],
+      [
+        228,
+        254
+      ],
+      [
+        213,
+        270
+      ],
+      [
+        211,
+        277
+      ],
+      [
+        215,
+        284
+      ],
+      [
+        222,
+        288
+      ],
+      [
+        224,
+        295
+      ],
+      [
+        221,
+        303
+      ],
+      [
+        212,
+        308
+      ],
+      [
+        195,
+        308
+      ],
+      [
+        186,
+        303
+      ],
+      [
+        164,
+        285
+      ],
+      [
+        154,
+        283
+      ],
+      [
+        141,
+        291
+      ],
+      [
+        132,
+        293
+      ],
+      [
+        123,
+        290
+      ],
+      [
+        118,
+        281
+      ],
+      [
+        115,
+        273
+      ],
+      [
+        101,
+        265
+      ],
+      [
+        80,
+        265
+      ],
+      [
+        73,
+        263
+      ],
+      [
+        62,
+        251
+      ],
+      [
+        53,
+        252
+      ],
+      [
+        39,
+        256
+      ],
+      [
+        30,
+        263
+      ],
+      [
+        17,
+        267
+      ],
+      [
+        10,
+        276
+      ],
+      [
+        0,
+        294
+      ]
+    ],
+    "views": {
+      "context": [
+        200,
+        182,
+        339
+      ],
+      "detail": [
+        218,
+        168,
+        195
+      ],
+      "angle": [
+        200,
+        186,
+        185
+      ]
+    },
+    "verticalExaggeration": 2.35,
+    "contourStepM": 1,
+    "section": [
+      [
+        185,
+        150
+      ],
+      [
+        265,
+        150
+      ]
+    ],
+    "kind": "castle"
+  },
+  "renderer": "c95a5b1be93e65f62a0a535de088422ad77ee7dc513a82ac564e1465f8fc9ae9",
+  "sharp": "0.35.6"
+}

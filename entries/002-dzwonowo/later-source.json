@@ -1,0 +1,26 @@
+{
+  "label": "Standard-resolution orthophoto mosaic (acquisition date unknown)",
+  "provider": "GUGiK / PZGiK",
+  "photo": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolution?SERVICE=WMS&REQUEST=GetMap&LAYERS=Raster&STYLES=&WIDTH=960&HEIGHT=760&FORMAT=image%2Fpng&VERSION=1.1.1&SRS=EPSG%3A2180&BBOX=373570%2C526700%2C374050%2C527080",
+  "acquisitionDate": null,
+  "retrievedOn": "2026-12-12",
+  "sourceRecord": "GUGiK StandardResolution WMS, untimed request; see photo and sourceSha256",
+  "sourceSha256": "48fdf67c788a80cab580e0ccbfb4184a0e3d7902577b14f9667de14017a44429",
+  "sourceSize": [960, 760],
+  "sourceBoundsEN": [373570, 526700, 374050, 527080],
+  "path": "inputs/later.png",
+  "sha256": "2a7d32c95f4e6a0acb422ae15399fa5d9988143f7fa9d1547ac94cb59588ad08",
+  "size": [760, 760],
+  "format": "PNG RGB, 8 bits per channel, no alpha",
+  "crs": "EPSG:2180 / E,N",
+  "boundsEN": [373620, 526700, 374000, 527080],
+  "metresPerPixel": 0.5,
+  "nativeMetresPerPixel": null,
+  "crop": [100, 0, 760, 760],
+  "process": "GDAL integer pixel crop in x, y, width, height order. No resampling, overlays, or colour adjustment.",
+  "verification": "All 1,732,800 decoded RGB channel bytes match the source window.",
+  "limitations": [
+    "The untimed WMS request records neither the image acquisition date nor native resolution. The archive retrieval date cannot establish which image was taken first.",
+    "Registration uses the WMS request footprint. Matching output bounds do not establish positional accuracy between the two photos."
+  ]
+}

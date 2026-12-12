@@ -1,0 +1,233 @@
+{
+  "schemaVersion": "1.0",
+  "title": "Castrum Ryn · The castle above the stream",
+  "researchQuestion": "How could a timber stronghold have looked in the Warmian landscape at the time of the 1351 grants?",
+  "subject": {
+    "kind": "building",
+    "name": "Castrum Ryn",
+    "place": "Ryn Reszelski, Warmia",
+    "timeSlice": "1351",
+    "state": "in use, imagined",
+    "viewpoint": "Oblique across a valley; 3:2 landscape",
+    "intendedUse": "Illustrative opening to a four-image social post. Separate from the measured views.",
+    "disclosure": "public"
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "CDW II 170, p. 171, two grants near Ryn",
+      "url": "https://prussia.online/Data/Book/co/codex-diplomaticus-warmiensis-2/02.%20Codex%20Diplomaticus%20Warmiensis.%20Bd.%20II%20%281864%29%20Google%2C%20OCR.pdf",
+      "authority": "primary-indirect",
+      "originFamilyId": "1351 charter",
+      "licenseOrUseBasis": "Chronology only",
+      "roles": [
+        "1351 charter"
+      ],
+      "accessedAt": "2026-12-12",
+      "pdfPage": 214
+    },
+    {
+      "id": "S2",
+      "citation": "GUGiK 2024 orthophoto and 2016 elevation model. Derived oblique frame 05, 2.1× vertical scale.",
+      "url": "entries/001-castrum-ryn/fieldbook/manifest.json",
+      "authority": "primary-direct",
+      "originFamilyId": "Modern topography",
+      "licenseOrUseBasis": "GUGiK public reuse of ortho and terrain; derived reference, not a Google capture",
+      "roles": [
+        "Modern topography"
+      ],
+      "accessedAt": "2026-12-12"
+    },
+    {
+      "id": "S3",
+      "citation": "Robert Klimek, Zaginione zamki i strażnice, Ryn discussion and regional conclusion, printed pp. 220–222",
+      "authority": "secondary",
+      "url": "https://www.bezpieczna-droga.net/images/design/pdf/Badania-naukowe/14--Klimek-Zaginione-zamki-i-straznice-poswiadczone-w-zrodlach-z-pierwszej-polowy-XIV-wieku-min.pdf",
+      "originFamilyId": "Klimek fieldwork and regional synthesis; cites S1 for charter",
+      "roles": [
+        "Regional timber tradition and location hypothesis only"
+      ],
+      "licenseOrUseBasis": "Read-only research, no illustrations supplied to generator",
+      "accessedAt": "2026-12-12",
+      "pdfPage": 22
+    },
+    {
+      "id": "S4",
+      "citation": "University of Gdańsk, Barczewko (1325–54)",
+      "url": "https://barczewko.ug.edu.pl/historia/",
+      "authority": "analogy",
+      "originFamilyId": "Contemporary Warmian town and separate guardhouse, not a plan for Ryn",
+      "licenseOrUseBasis": "Context only, no images used",
+      "roles": [
+        "Contemporary Warmian town and separate guardhouse, not a plan for Ryn"
+      ],
+      "accessedAt": "2026-12-12"
+    }
+  ],
+  "visualDecisions": [
+    {
+      "id": "V1",
+      "element": "Time and name",
+      "depiction": "Castrum Ryn, Warmia, 1351",
+      "status": "documented",
+      "impact": "high",
+      "sourceIds": [
+        "S1"
+      ],
+      "rationale": "The grants identify a castle by name, not a plan.",
+      "alternatives": [],
+      "uncertaintyTreatment": "not-applicable",
+      "promptClause": "Castrum Ryn, Warmia, 1351",
+      "inspectionCheck": "Castrum Ryn, Warmia, 1351"
+    },
+    {
+      "id": "V2",
+      "element": "Setting",
+      "depiction": "Fictional hill shoulder above a small stream",
+      "status": "illustrative",
+      "impact": "high",
+      "sourceIds": [
+        "S2",
+        "S3"
+      ],
+      "rationale": "Modern relief informs the composition, but neither placement nor medieval vegetation is known.",
+      "alternatives": [
+        "A location elsewhere in the area"
+      ],
+      "uncertaintyTreatment": "single-main-with-disclosure",
+      "promptClause": "Fictional hill shoulder above a small stream",
+      "inspectionCheck": "Fictional hill shoulder above a small stream"
+    },
+    {
+      "id": "V3",
+      "element": "Construction",
+      "depiction": "Timber tower, hall, yard, wooden enclosure on an earthen bank",
+      "status": "illustrative",
+      "impact": "high",
+      "sourceIds": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "rationale": "Timber is a regional analogy. Barczewko was a settlement and a separate guardhouse of a similar date in Warmia. Its plan is not transferred. Tower height, roof, wall, ancillary buildings and site extent are invented.",
+      "alternatives": [
+        "Smaller fortified residence",
+        "Different construction or plan"
+      ],
+      "uncertaintyTreatment": "single-main-with-disclosure",
+      "promptClause": "Timber tower, hall, yard, wooden enclosure on an earthen bank",
+      "inspectionCheck": "Timber tower, hall, yard, wooden enclosure on an earthen bank"
+    },
+    {
+      "id": "V4",
+      "element": "Everyday activity",
+      "depiction": "Small figures and a trace of smoke",
+      "status": "illustrative",
+      "impact": "low",
+      "sourceIds": [
+        "S1"
+      ],
+      "rationale": "Human scale only; no claim to depict named residents.",
+      "alternatives": [
+        "Unoccupied yard"
+      ],
+      "uncertaintyTreatment": "single-main-with-disclosure",
+      "promptClause": "Small figures and a trace of smoke",
+      "inspectionCheck": "Small figures and a trace of smoke"
+    }
+  ],
+  "negativeConstraints": [
+    {
+      "constraint": "No monumental stone complex, flags or modern structures",
+      "reason": "Would import unsupported details and confuse the lost site with the extant castle at another Ryn.",
+      "sourceIds": [
+        "S1",
+        "S3"
+      ]
+    },
+    {
+      "constraint": "No measurement lines or map labels",
+      "reason": "Generated pixels are not data.",
+      "sourceIds": [
+        "S2"
+      ]
+    }
+  ],
+  "prompt": {
+    "useCase": "historical-scene",
+    "assetType": "Social lead image",
+    "primaryRequest": "How could a timber stronghold have looked in the Warmian landscape at the time of the 1351 grants?",
+    "structuralAnchors": [
+      "One timber tower on high ground above a stream"
+    ],
+    "culturalMaterialDetails": [
+      "Heavy wooden enclosure, shingle roofs"
+    ],
+    "sceneAndEnvironment": [
+      "Lowland Warmian woodland"
+    ],
+    "composition": "Oblique across a valley; 3:2 landscape",
+    "lightingAndMood": "Sunlit roof, umber and moss gouache",
+    "constraints": [
+      "No map marks or text"
+    ],
+    "avoid": [
+      "Fantasy castles",
+      "Anachronistic structures"
+    ],
+    "finalPrompt": "Use case: historical-scene. A single full-bleed 3:2 landscape editorial painting of the elusive Castrum Ryn, Warmia in north-eastern Poland, around 1351, imagined in everyday use. Image 1 is ONLY a composition and landform reference. Translate its sloping grassy shoulder, woods and dark curving valley below into a complete historical landscape. Replace the whole map with art; all map overlays, red strokes, white contours, dot and modern buildings must disappear.\n\nA compelling, clearly legible small medieval timber castle stands on the high, flatter middle-left shoulder ABOVE the stream. Oblique bird’s eye from across the valley, slightly lower than the reference so we can see the front of the buildings and into the yard. Let the whole stronghold fill roughly 55% of the width, the dominant shape and the immediate focal point at phone size. One tall, stout, square timber tower with a broad overhanging upper storey and steep weathered shingle hip roof, an attached gable-roofed hall and two much lower utilitarian timber ranges around a worn courtyard. Closely set heavy squared oak log curtain on a low irregular grassy earth bank, with a timber gate opening and muddy approach that winds in from the left. Strong tactile textures, mismatched repairs, deep dark timber under the eaves. Real gravity, everything rooted in the ground. A couple of very small everyday figures in plain wool for scale. Just a wisp of hearth smoke. A narrow, dark silver-brown ribbon of water twists at the bottom of the slope along the foreground and up the right, with reeds, alder, dark oak woods and muted olive meadow. Gentle rolling lowland relief, no mountains or precipitous cliffs. \n\nBeautiful hand-painted museum illustration, the clarity of an architectural cutaway with the buildings intact. Natural opaque gouache, confident dry brush marks and fine pencil edges, selective sharpness on the warm sunlit tower. A shaft of low amber light raking across roofs, deep mossy shadows, soft parchment highlights and smoky umber greens. Full colour and volume, visibly drawn, NOT a photograph or a line drawing laid on a photo. Intimate, restrained, evocative. No blue cast, fantasy, stone castle, turret clusters, spires, heraldry, banners, battle, modern roads or fields, pristine model, floating platform, borders, inset, type, labels, watermark, cartographic marks, diagrams or numbers."
+  },
+  "review": {
+    "anachronismChecks": [
+      "No modern buildings or heraldry"
+    ],
+    "geometryChecks": [
+      "Compact enclosure on high ground, water below"
+    ],
+    "culturalChecks": [
+      "No specific arms or regalia"
+    ],
+    "unresolvedHighImpact": [
+      "V2",
+      "V3"
+    ],
+    "variantPolicy": "decision-specific",
+    "outputChecked": true,
+    "remainingIssues": [
+      "The view is closer to the buildings and lower than the terrain reference. No direct alignment with the survey should be inferred. Architecture, ground cover, animals and people are illustrative."
+    ],
+    "expertReview": {
+      "status": "not-requested",
+      "reviewerRole": "",
+      "notes": ""
+    },
+    "notes": "Checked the full 1536 × 1024 image. Timber enclosure above a stream with one roofed tower, a hall and two smaller structures. Two figures, fowl and a smoking hearth suggest ordinary use. No labels, map overlays, modern buildings or heraldry."
+  },
+  "generation": {
+    "tool": "OpenAI built-in image_gen",
+    "generatedAt": "2026-12-12",
+    "outputPath": "entries/001-castrum-ryn/post/01-castrum-ryn.png",
+    "promptVersion": "1",
+    "referenceImages": [
+      {
+        "pathOrUrl": "entries/001-castrum-ryn/fieldbook/images/05-angle.jpg",
+        "role": "composition or style reference",
+        "licenseOrUseBasis": "GUGiK public reuse of ortho and terrain; derived reference, not a Google capture",
+        "sha256": "94ba3260a13d64cbf5517570dfe29b7b41013053107154f96a5b0e6e15a85a45"
+      }
+    ],
+    "sha256": "3c9686af4c87ff2b94c4bb5777f19510b189fc08a41fa22f61c15b713e90fff5"
+  },
+  "caption": {
+    "label": "Illustrative reconstruction",
+    "summary": "Castrum Ryn, Warmia, 1351. AI illustration informed by modern GUGiK terrain.",
+    "uncertaintyStatement": "A grant attests the name. The precise site, plan, landscape and appearance are conjectural.",
+    "sourceIds": [
+      "S1",
+      "S2",
+      "S3",
+      "S4"
+    ]
+  },
+  "localReferenceBase": "archeo repository root"
+}

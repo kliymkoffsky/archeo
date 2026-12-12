@@ -1,0 +1,14 @@
+{
+  "name": "archeo",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "fieldbook": "node build-books.cjs",
+    "render": "node render.cjs entries/001-castrum-ryn entries/002-dzwonowo",
+    "contours": "node contours.cjs",
+    "test": "node --test tests/*.test.cjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6"
+  }
+}

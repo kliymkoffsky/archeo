@@ -1,0 +1,41 @@
+{
+  "title": "Castrum Ryn?",
+  "subtitle": "Ryn Reszelski, Warmia · A grant from 1351 mentions a castle nearby. The drawing follows an undated bend, located by eye to about 10 m. It does not show a known castle wall.",
+  "credit": "GUGiK, Poland · July 2024 aerial photo · October 2016 ground survey",
+  "posts": [
+    "A 1351 grant mentions a castle at Ryn. Could this be a trace of it?\n\nLook inside the circle. Remove the trees and two dark lines meet at a bend. Put the trees back and one line follows a field edge.\n\nRyn Reszelski, Poland · GUGiK",
+    "The bend sits above a stream valley. From the red dot the ground falls 12.78 m in just 80 m. That measures the hillside, not a castle ditch.\n\nWhite contours every metre. Heights exaggerated 2.1× in the tilted view and 2× in the profile. GUGiK, Poland."
+  ],
+  "labels": {
+    "wide": [
+      "Where did the castle stand?",
+      "Drag the circle to see the ground beneath the trees. Look for two dark strips meeting at an angle. Red follows the suspected bend.",
+      "A circular patch of shaded terrain within woodland reveals two angled strips."
+    ],
+    "residual": [
+      "Look just inside the red strokes.",
+      "The darker strips lie below the ground around them. Turn the guides off. Can you still follow both arms?",
+      "Light and dark relief with two fine guides beside the angular depression."
+    ],
+    "detail": [
+      "Now put the trees back.",
+      "Same crop. The lower arm runs along the tree line between fields. A farm boundary could explain that part of the shape.",
+      "A hedge follows the lower guide. A white ruler runs 80 m east from the bend."
+    ],
+    "relief": [
+      "A spur above the valley",
+      "The ground falls away to the east and south. White lines are 1 m apart in height, with a heavier line every 5 m.",
+      "Wide bare-earth view with a dark winding valley below the slope."
+    ],
+    "angle": [
+      "Which way does it slope?",
+      "Look northwest across the valley. The short arm stays high while the longer one descends. Heights are exaggerated 2.1×.",
+      "Oblique aerial draped over terrain. The longer arm crosses successive contours."
+    ],
+    "section": [
+      "12.78 m down in 80 m",
+      "Due east from the bend, the red profile falls from 102.76 to 89.98 m. White ticks are 10 m apart. Height is doubled. This is the hillside, not a ditch depth.",
+      "A measured red slope descends below a horizontal white ruler."
+    ]
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Unannotated, aligned real-data inputs for a renderer example; not an archaeological interpretation or clearance.",
+  "sourceAccess": "public",
+  "attribution": "GUGiK / PZGiK · Geoportal.gov.pl",
+  "horizontalCrs": "EPSG:2180 (ETRS89 / Poland CS92)",
+  "axisOrder": ["easting", "northing"],
+  "bboxOrder": ["west", "south", "east", "north"],
+  "bboxPixelEdgesM": [373620, 526700, 374000, 527080],
+  "extentM": [380, 380],
+  "gridConvention": "North up, west to east within each row, north to south between rows. Affine transforms use outer pixel edges. Pixel centers are offset by half a cell in each direction.",
+  "orthophoto": {
+    "source": {
+      "provider": "GUGiK / PZGiK",
+      "product": "Archival standard-resolution Polish national orthophoto (WMS 1.1.1 RGB rendering)",
+      "originalUrl": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolutionTime?SERVICE=WMS&REQUEST=GetMap&LAYERS=Raster&STYLES=&WIDTH=960&HEIGHT=760&FORMAT=image%2Fpng&VERSION=1.1.1&SRS=EPSG%3A2180&BBOX=373570%2C526700%2C374050%2C527080&TIME=2010-12-01",
+      "retrievedOn": "2026-12-12",
+      "acquisitionDate": "2010-07-08",
+      "acquisitionDateBasis": "Recorded in the local archive's source metadata. The WMS TIME selector is not the acquisition date.",
+      "nativeGroundSampleDistanceM": null,
+      "renderedMetresPerPixel": 0.5,
+      "licence": "GUGiK states orthophoto data are free to download and may be used for any purpose; no named standard licence is stated on the product page.",
+      "licenceUrl": "https://www.geoportal.gov.pl/pl/dane/ortofotomapa-orto/",
+      "width": 960,
+      "height": 760,
+      "bboxPixelEdgesM": [373570, 526700, 374050, 527080],
+      "sha256": "858eebea27e70ac5782689cc349f229c0ad5ce9f925b2544c7576bd28980def3",
+      "bytes": 1533472,
+      "registrationBasis": "The archived PNG has no embedded geotransform; registration comes from its WMS 1.1.1 SRS, bounding box, and dimensions."
+    },
+    "output": {
+      "path": "inputs/ortho.png",
+      "format": "PNG RGB, 8 bits per channel, no alpha",
+      "width": 760,
+      "height": 760,
+      "metresPerPixel": 0.5,
+      "affineGdal": [373620, 0.5, 0, 527080, 0, -0.5],
+      "sourcePixelWindowXYWH": [100, 0, 760, 760],
+      "process": "GDAL translate -of PNG -srcwin 100 0 760 760 from the archived WMS PNG. Lossless integer-pixel center crop; no resampling or contrast adjustment.",
+      "sha256": "85f1fc5625097bd59efc5d365cfcf643f302526db16f1c492dfd868a78263234",
+      "bytes": 1186795
+    }
+  },
+  "terrain": {
+    "source": {
+      "provider": "GUGiK / PZGiK",
+      "product": "Numeryczny Model Terenu (NMT), GRID1 WCS 1.0.0, DTM_PL-KRON86-NH_TIFF",
+      "originalUrl": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/NMT/GRID1/WCS/DigitalTerrainModelFormatTIFF?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=DTM_PL-KRON86-NH_TIFF&WIDTH=380&HEIGHT=380&FORMAT=image%2ftiff&BBOX=373620%2c526700%2c374000%2c527080&CRS=EPSG%3a2180&RESPONSE_CRS=EPSG%3a2180",
+      "serviceDocumentationUrl": "https://www.geoportal.gov.pl/pl/usluga/uslugi-pobierania-wcs/",
+      "retrievedOn": "2026-12-12",
+      "acquisitionDate": null,
+      "verticalReference": "PL-KRON86-NH (named by the WCS coverage)",
+      "verticalUnit": "metre",
+      "licence": "GUGiK states elevation model data are free and may be used for any purpose; no named standard licence is stated on the product page.",
+      "licenceUrl": "https://www.geoportal.gov.pl/pl/dane/numeryczny-model-terenu-nmt/",
+      "path": "inputs/elevation-source.tif",
+      "affineGdal": [373619.9999998978, 1.000000000004761, 0, 527079.9999995548, 0, -1.000000000022116],
+      "dataAxisToEpsgAxisMapping": [2, 1],
+      "pixelIsArea": true,
+      "sha256": "2f6e8d171f9032346d744803ecda7392025d950199ca56fc0dc345b28bf7df56",
+      "bytes": 578511,
+      "notes": "WCS returned the requested nominal 1 m grid; server-side sampling method and coverage acquisition date are not identified in this response."
+    },
+    "output": {
+      "path": "inputs/elevation.f32",
+      "format": "Headerless IEEE 754 Float32, little-endian, row-major, one band, no padding",
+      "width": 380,
+      "height": 380,
+      "metresPerCell": 1,
+      "affineGdal": [373620, 1, 0, 527080, 0, -1],
+      "process": "Read the single floating-point band in GDAL raster order and serialize samples as little-endian Float32; no local resampling, offset, or vertical datum conversion.",
+      "sha256": "c08bc0b2d162b7ec34741d9adfae373fcb83facf63017640923808322fbc43a9",
+      "bytes": 577600,
+      "finiteSampleCount": 144400,
+      "noDataValue": null,
+      "observedElevationRangeM": [74.37, 92.59]
+    }
+  },
+  "verification": {
+    "gdalVersion": "3.13.1",
+    "sharedFootprint": "Source transforms agree at the output pixel edges to within 0.000001 m of the requested grid. Each terrain cell spans a 2 by 2 block of colour pixels.",
+    "orthophotoPixelCheck": "All 1,732,800 decoded channel bytes match the source window.",
+    "terrainSampleCheck": "The terrain source has one Float32 band with no declared no-data value. All 144,400 output samples are finite.",
+    "limit": "Grid registration does not measure source positional accuracy or cross-date change. No marks, feature locations, or field-access information were identified."
+  }
+}

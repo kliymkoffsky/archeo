@@ -1,0 +1,133 @@
+{
+  "sensitivity": "public",
+  "credit": "GUGiK, Poland. RGB 1374145 and NMT 703361. Derived graphics by archeo.",
+  "map": "https://www.google.com/maps/search/?api=1&query=54.0239592%2C21.0155735",
+  "photo": "https://opendata.geoportal.gov.pl/ortofotomapa/81423/81423_1374145_N-34-67-C-c-3-1.tif",
+  "dtm": "https://opendata.geoportal.gov.pl/NumDaneWys/NMT/65516/65516_703361_N-34-67-C-c-3-1.asc",
+  "boundsEN": [
+    631810.5,
+    686020.5,
+    632210.5,
+    686420.5
+  ],
+  "dates": [
+    "2024-07-10",
+    "2016-10-27"
+  ],
+  "resolutionM": [
+    0.25,
+    1
+  ],
+  "measurement": {
+    "start": [
+      185,
+      150
+    ],
+    "end": [
+      265,
+      150
+    ],
+    "rawMetres": [
+      102.76,
+      89.98
+    ],
+    "median5x5Metres": [
+      102.7,
+      90
+    ],
+    "interpretation": "Present relief on a selected section. No inference of historical surface or ditch depth."
+  },
+  "frame": [
+    1800,
+    1200
+  ],
+  "crs": "EPSG:2180 / E,N",
+  "vertical": "PL-KRON86-NH",
+  "role": "derived-visualization",
+  "contourIntervalM": 1,
+  "indexIntervalM": 5,
+  "sectionTickM": 10,
+  "sectionRawStepM": 1,
+  "processing": "GUGiK overhead RGB and 1 m terrain on the same grid. True north approximately up. White contours on a smoothed grid (Gaussian 1.25 m and 3.6 m, mixed 68:32). Tilted photo projected onto that surface. The profile uses original unsmoothed grid heights every metre with linear interpolation. Height exaggeration applies only to projection.",
+  "decision": "Dashed red: hand-picked, undated bend, possibly a field boundary; allow about 10 m. Solid red: measured eastward section. No castle footprint inferred. Matched clean frames retain the photo without tint or linework.",
+  "files": [
+    {
+      "cam": {
+        "center": [
+          224,
+          154
+        ],
+        "width": 247,
+        "pitch": 90,
+        "exaggeration": 1
+      },
+      "clean": {
+        "file": "01-plan-clean.jpg",
+        "sha256": "c7dfcfcc480113f3eb5c24e8fe674396f48b88050d18fe5a0f8dbaeeb936b9d0"
+      },
+      "result": {
+        "file": "01-plan.jpg",
+        "sha256": "4db190a198287e6f4ca625318bde418dcfe40e520b7d23fc42ec941f1de88068"
+      },
+      "overlay": "1e68658219dc58728ef91154bbdf6f7928b48b4a3d58021cba0ec536be7fb044",
+      "pin": [
+        615.7894736842105,
+        570.8502024291498
+      ]
+    },
+    {
+      "cam": {
+        "center": [
+          222,
+          150
+        ],
+        "width": 166,
+        "pitch": 34,
+        "exaggeration": 2
+      },
+      "clean": {
+        "file": "02-section-clean.jpg",
+        "sha256": "49f8ad0c7c438aecc4299b3e8e4d348c846fa516ed7cded60c34dbffb92c293a"
+      },
+      "result": {
+        "file": "02-section.jpg",
+        "sha256": "9147c71788358d148e83e8af97fc0198382f4e4a2c873378256bf1251b0ee04c"
+      },
+      "overlay": "916e34cb785b7a84e58ef2259758f14be399cd491c5d494b96e58e9b201f042c",
+      "pin": [
+        498.7951807228916,
+        513.1321064390515
+      ]
+    }
+  ],
+  "gridHash": "184855c0c2b02e4a36bd169ae8ea5839f6eba5e722d74d3deb7807c49b5b423b",
+  "photoHash": "2c73a4217502a700eb7845ce53552f1dd117039332a22c19e13698526884ac0c",
+  "trace": [
+    [
+      208,
+      105.6
+    ],
+    [
+      185,
+      150
+    ],
+    [
+      249.2,
+      194.4
+    ]
+  ],
+  "renderers": [
+    [
+      "contours.cjs",
+      "cfd3c3b24a08f64b841bed54200cb6f7e7d81554f66d693b040f2f19556a0da2"
+    ],
+    [
+      "render.cjs",
+      "c95a5b1be93e65f62a0a535de088422ad77ee7dc513a82ac564e1465f8fc9ae9"
+    ],
+    [
+      "study.cjs",
+      "a0348d67dcf6664af73c5d5c26c2c973f91b0fe6e576f6288f040c1a30c7be7b"
+    ]
+  ]
+}

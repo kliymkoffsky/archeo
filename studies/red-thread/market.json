@@ -1,0 +1,107 @@
+{
+  "sensitivity": "public",
+  "source": {
+    "credit": "GUGiK / PZGiK, Poland",
+    "photo": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolutionTime?SERVICE=WMS&REQUEST=GetMap&LAYERS=Raster&STYLES=&WIDTH=960&HEIGHT=760&FORMAT=image%2Fpng&VERSION=1.1.1&SRS=EPSG%3A2180&BBOX=373570%2C526700%2C374050%2C527080&TIME=2010-12-01",
+    "model": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/NMT/GRID1/WCS/DigitalTerrainModelFormatTIFF?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=DTM_PL-KRON86-NH_TIFF&WIDTH=380&HEIGHT=380&FORMAT=image%2ftiff&BBOX=373620%2c526700%2c374000%2c527080&CRS=EPSG%3a2180&RESPONSE_CRS=EPSG%3a2180",
+    "dates": [
+      "2010-07-08",
+      null
+    ],
+    "boundsEN": [
+      373620,
+      526700,
+      374000,
+      527080
+    ],
+    "crs": "EPSG:2180 / E,N",
+    "source": "https://nid.pl/dopobrania/OZA2017/Dzwonowo.-%C5%9Aredniowieczne-zaginione-miasto-tom-1-%C5%9Arodowisko-naturalne%2C-zarys-dziej%C3%B3w%2C-badania-nieinwazyjne.pdf#page=286",
+    "placement": "Approximate interpretation of the published 69 m square, using paths and field edges. Allow tens of metres. On the full 960 × 760 archive image: [374,371], [503,322], [552,451], [423,500]. Convert x by (x−100)/2−0.5 and y by y/2−0.5 for grid cell centres. Rings show selected dark patches, not structural identifications.",
+    "symbol": "Tabler building-store via Iconify, MIT licence in assets/LICENSE-Tabler.txt.",
+    "map": "https://www.google.com/maps/search/?api=1&query=52.59296447%2C17.13636580",
+    "lines": "Broken vermilion outline for the hypothetical market. No outline in the crop-mark detail."
+  },
+  "files": [
+    {
+      "file": "market-relief.jpg",
+      "hash": "c71f6ca47dac5b7cc286d3c01127e8cad23c8ff18d79b5daa95fc4725755b5ba"
+    },
+    {
+      "file": "market-aerial.jpg",
+      "hash": "5cee61aff46f85a36e07cc9ff39f41cd700dbaa2c2617e7a96a181b4ab77e252"
+    }
+  ],
+  "cam": {
+    "center": [
+      183,
+      207
+    ],
+    "span": 159,
+    "rotation": 57,
+    "pitch": 26,
+    "corner": 1.75,
+    "step": 17.25,
+    "focus": [
+      181,
+      205
+    ]
+  },
+  "grid": "c08bc0b2d162b7ec34741d9adfae373fcb83facf63017640923808322fbc43a9",
+  "photo": "85f1fc5625097bd59efc5d365cfcf643f302526db16f1c492dfd868a78263234",
+  "scene": "3adebad41c7395a96cddeb07e0db8096b61b21274374c48e8be0c33533e0a40b",
+  "renderer": "a0348d67dcf6664af73c5d5c26c2c973f91b0fe6e576f6288f040c1a30c7be7b",
+  "frame": [
+    1800,
+    1200
+  ],
+  "type": "derived-visualization",
+  "heightFactor": 1,
+  "strokePx": 5.3,
+  "method": "Orthographic. Rotation clockwise in raster coordinates; pitch above horizontal. Ground smoothed with 1.25 m and 3.6 m Gaussian kernels, mixed 68:32. 1.75 m corner trims in ink only. Grid follows local axes, not a feature. No labels or markers.",
+  "loader": "c95a5b1be93e65f62a0a535de088422ad77ee7dc513a82ac564e1465f8fc9ae9",
+  "sharp": "0.35.6",
+  "trace": [
+    [
+      136.5,
+      185
+    ],
+    [
+      201,
+      160.5
+    ],
+    [
+      225.5,
+      225
+    ],
+    [
+      161,
+      249.5
+    ],
+    [
+      136.5,
+      185
+    ]
+  ],
+  "screen": [
+    [
+      822.1702343388744,
+      370.18027679871994
+    ],
+    [
+      1452.4718947894269,
+      535.9605865147283
+    ],
+    [
+      991.1444011145776,
+      791.031731851969
+    ],
+    [
+      360.8427406640251,
+      650.341077330115
+    ],
+    [
+      822.1702343388744,
+      370.18027679871994
+    ]
+  ]
+}

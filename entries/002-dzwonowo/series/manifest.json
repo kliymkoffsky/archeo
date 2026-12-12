@@ -1,0 +1,187 @@
+{
+  "files": [
+    {
+      "file": "01-fusion.jpg",
+      "sha256": "1aa6558c2b04b4c3b017704afeb6e9c8d1a7395eafbfe2985bedddab4d1fb131",
+      "pin": [
+        763.8709677419355,
+        867.0967741935484
+      ],
+      "overlayHash": "9b0d7d409a938b9eb45a3dca8f12d11e0e4ea12ff1c0f9ff7b79f9ba52f8612c"
+    },
+    {
+      "file": "02-relief.jpg",
+      "sha256": "116df4f5e3492b61d66feb95cfb23496f33eadde9ae89cf96784b1d0292313d6",
+      "pin": [
+        763.8709677419355,
+        867.0967741935484
+      ],
+      "overlayHash": "9b0d7d409a938b9eb45a3dca8f12d11e0e4ea12ff1c0f9ff7b79f9ba52f8612c"
+    },
+    {
+      "file": "03-detail.jpg",
+      "sha256": "261b45a58d7d8b918a21fa45b74fede33e81424ce1d3c93c4992ba86f8446879",
+      "pin": [
+        1038.9610389610389,
+        737.6623376623377
+      ],
+      "overlayHash": "fa2c8ac360da367a910233b50c6d2a1c7afb259ed40c03ab080509a1f990b6d0"
+    },
+    {
+      "file": "04-angle.jpg",
+      "sha256": "e07ea4186f0d185a90150a567f606ed614731714249cd1fc7b763abb7370086d",
+      "pin": [
+        667.8074438658936,
+        858.0707776775461
+      ],
+      "overlayHash": "9e83d78bca191d628011ff5767617f0c1bec7b1d29c0bc57b3d29a6104daf408"
+    }
+  ],
+  "pixels": [
+    1600,
+    1600
+  ],
+  "sensitivity": "public",
+  "source": {
+    "credit": "GUGiK / PZGiK, Poland",
+    "photo": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/ORTO/WMS/StandardResolutionTime?SERVICE=WMS&REQUEST=GetMap&LAYERS=Raster&STYLES=&WIDTH=960&HEIGHT=760&FORMAT=image%2Fpng&VERSION=1.1.1&SRS=EPSG%3A2180&BBOX=373570%2C526700%2C374050%2C527080&TIME=2010-12-01",
+    "model": "https://mapy.geoportal.gov.pl/wss/service/PZGIK/NMT/GRID1/WCS/DigitalTerrainModelFormatTIFF?SERVICE=WCS&VERSION=1.0.0&REQUEST=GetCoverage&COVERAGE=DTM_PL-KRON86-NH_TIFF&WIDTH=380&HEIGHT=380&FORMAT=image%2ftiff&BBOX=373620%2c526700%2c374000%2c527080&CRS=EPSG%3a2180&RESPONSE_CRS=EPSG%3a2180",
+    "dates": [
+      "2010-07-08",
+      null
+    ],
+    "boundsEN": [
+      373620,
+      526700,
+      374000,
+      527080
+    ],
+    "crs": "EPSG:2180 / E,N",
+    "source": "https://nid.pl/dopobrania/OZA2017/Dzwonowo.-%C5%9Aredniowieczne-zaginione-miasto-tom-1-%C5%9Arodowisko-naturalne%2C-zarys-dziej%C3%B3w%2C-badania-nieinwazyjne.pdf#page=286",
+    "placement": "Approximate interpretation of the published 69 m square, using paths and field edges. Allow tens of metres. On the full 960 × 760 archive image: [374,371], [503,322], [552,451], [423,500]. Convert x by (x−100)/2−0.5 and y by y/2−0.5 for grid cell centres. Rings show selected dark patches, not structural identifications.",
+    "symbol": "Tabler building-store via Iconify, MIT licence in assets/LICENSE-Tabler.txt.",
+    "map": "https://www.google.com/maps/search/?api=1&query=52.59296447%2C17.13636580",
+    "lines": "Broken vermilion outline for the hypothetical market. No outline in the crop-mark detail."
+  },
+  "processing": "Photo texture weights 67%, 12%, 81% and 53% before hillshading. 1 m contours, heavier at 5 m. Tapered lines show steep slopes. Orange denotes a hypothesis, blue a valley where present. Marked ribbon widths are symbolic. No subsurface geometry.",
+  "angle": {
+    "view": "Looking northwest from the southeast, orthographic oblique. No subsurface geometry.",
+    "verticalExaggeration": 2.35
+  },
+  "symbol": "bf225e4f8bd6beedf104e54300af388a7f8b9612b8d9d237b216ab8093a0f649",
+  "scene": {
+    "name": "Dzwonowo",
+    "kind": "market",
+    "size": 380,
+    "metresPerCell": 1,
+    "photoScale": 2,
+    "orthoHash": "85f1fc5625097bd59efc5d365cfcf643f302526db16f1c492dfd868a78263234",
+    "gridHash": "c08bc0b2d162b7ec34741d9adfae373fcb83facf63017640923808322fbc43a9",
+    "pin": [
+      181,
+      205
+    ],
+    "trace": [
+      [
+        136.5,
+        185
+      ],
+      [
+        201,
+        160.5
+      ],
+      [
+        225.5,
+        225
+      ],
+      [
+        161,
+        249.5
+      ],
+      [
+        136.5,
+        185
+      ]
+    ],
+    "valley": [],
+    "views": {
+      "context": [
+        188,
+        192,
+        310
+      ],
+      "detail": [
+        158,
+        211,
+        154
+      ],
+      "angle": [
+        189,
+        191,
+        173
+      ]
+    },
+    "verticalExaggeration": 2.35,
+    "contourStepM": 1,
+    "section": [],
+    "patches": [
+      [
+        124.5,
+        175,
+        5
+      ],
+      [
+        139,
+        174.5,
+        4.6
+      ],
+      [
+        156,
+        177.5,
+        5.1
+      ],
+      [
+        169,
+        171,
+        4.3
+      ],
+      [
+        180,
+        165.5,
+        4
+      ],
+      [
+        130,
+        204,
+        4
+      ],
+      [
+        140,
+        198.8,
+        3.8
+      ],
+      [
+        142,
+        207.5,
+        3.8
+      ],
+      [
+        162,
+        257.5,
+        5.3
+      ],
+      [
+        168,
+        269.5,
+        5.2
+      ],
+      [
+        156.5,
+        273,
+        4.4
+      ]
+    ]
+  },
+  "renderer": "c95a5b1be93e65f62a0a535de088422ad77ee7dc513a82ac564e1465f8fc9ae9",
+  "sharp": "0.35.6"
+}

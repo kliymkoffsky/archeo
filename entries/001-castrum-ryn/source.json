@@ -1,0 +1,142 @@
+{
+  "name": "Castrum Ryn",
+  "sensitivity": "public",
+  "role": "Undated terrain trace. Castle location unknown.",
+  "capture": {
+    "source": "https://www.google.com/maps/@?api=1&map_action=map&center=54.02377386%2C21.01590055&zoom=18&basemap=satellite",
+    "view": "Google Maps satellite, north up, zoom 18, isolated signed-out session",
+    "accessed": "2026-12-12",
+    "acquisitionDate": "unavailable",
+    "attribution": "Google Maps · Zdjęcia ©2026 Airbus,CNES / Airbus,Maxar Technologies,Dane mapy ©2026 Google",
+    "use": "One static educational annotation with visible credits. No Street View.",
+    "viewport": [
+      1600,
+      1340
+    ],
+    "cropXYWH": [
+      352,
+      430,
+      860,
+      626
+    ],
+    "approximateCornersLonLat": [
+      [
+        21.0134973,
+        54.0245302
+      ],
+      [
+        21.0181107,
+        54.0245302
+      ],
+      [
+        21.0181107,
+        54.0225575
+      ],
+      [
+        21.0134973,
+        54.0225575
+      ]
+    ],
+    "hash": "7841d27e352a3564a09dc0c1b728da05a2b66720d2b1cd7be438a959053e3704"
+  },
+  "terrain": {
+    "id": "GUGiK 703361",
+    "date": "2016-10-27",
+    "crs": "EPSG:2180 / E,N",
+    "vertical": "PL-KRON86-NH",
+    "sampleHash": "a7028ae21ae082d2408c6e272cb77ad39b2f718750271d17dbaf514251672e26",
+    "sampleExtent": [
+      631810.5,
+      686020.5,
+      632210.5,
+      686420.5
+    ],
+    "pinEN": [
+      631996,
+      686270
+    ],
+    "pinLatLon": [
+      54.0239592,
+      21.0155735
+    ],
+    "traceEN": [
+      [
+        632019,
+        686314.4
+      ],
+      [
+        631996,
+        686270
+      ],
+      [
+        632060.2,
+        686225.6
+      ]
+    ],
+    "elevationM": 102.76,
+    "precision": "Approximate graphical registration. Allow 10 m for the visual pick. Unknown age."
+  },
+  "output": {
+    "file": "castrum-ryn.jpg",
+    "hash": "14919b59cd1ee765c098b0137fc1a7defe9b2ec38e7a8a0b68d49233ca6365e5",
+    "overlayHash": "555716dd3a57fc7a2feacd58edeaed0f9ec9f06077b605aa4a2473cd420f1f86",
+    "digest": "SHA-256",
+    "role": "Separate Google Maps alternate, attribution retained"
+  },
+  "series": {
+    "manifest": "series/manifest.json",
+    "photo": "https://opendata.geoportal.gov.pl/ortofotomapa/81423/81423_1374145_N-34-67-C-c-3-1.tif",
+    "model": "https://opendata.geoportal.gov.pl/NumDaneWys/NMT/65516/65516_703361_N-34-67-C-c-3-1.asc",
+    "resolutionM": [
+      0.25,
+      1
+    ],
+    "dates": [
+      "2024-07-10",
+      "2016-10-27"
+    ],
+    "cropPhotoPixels": [
+      3560,
+      7392,
+      1600,
+      1600
+    ],
+    "cropTerrainCells": [
+      891,
+      1848,
+      400,
+      400
+    ],
+    "pixelConvention": "Zero-based cell centres in scene.json, first at E631811 N686420 in EPSG:2180. x east and y south.",
+    "river": "Valley trace follows the low part of the survey model with a visual cross-check against the Ryn stream, © OpenStreetMap contributors (ODbL), way 203158659. Approximate, no surveyed banks.",
+    "measurement": {
+      "start": [
+        185,
+        150
+      ],
+      "end": [
+        265,
+        150
+      ],
+      "rawMetres": [
+        102.76,
+        89.98
+      ],
+      "median5x5Metres": [
+        102.7,
+        90
+      ],
+      "interpretation": "Present relief on a selected section. No inference of historical surface or ditch depth."
+    },
+    "credit": "GUGiK, Poland. RGB 1374145 and NMT 703361. Derived graphics by archeo.",
+    "lines": "1 m contours, major at 5 m. Tapered lines point downhill. The open vermilion band is an undated interpretation with bars at 10 m plan intervals. Only the approximate stream trace receives two passes of corner smoothing.",
+    "boundsEN": [
+      631810.5,
+      686020.5,
+      632210.5,
+      686420.5
+    ],
+    "symbol": "Tabler building-castle via Iconify, MIT licence in assets/LICENSE-Tabler.txt.",
+    "map": "https://www.google.com/maps/search/?api=1&query=54.0239592%2C21.0155735"
+  }
+}
