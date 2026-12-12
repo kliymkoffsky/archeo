@@ -1,0 +1,8 @@
+1. Location
+North-up aerial photograph of Ryn Reszelski in Warmia, northern Poland, with an inset of Poland. A white square 200 m across marks the hillside east of the village. Point P, at 54.02396° N, 21.01557° E, marks a bend in the terrain to within roughly 10 m. It is not a confirmed castle location. GUGiK 2024; Natural Earth inset.
+
+2. Three-dimensional terrain
+The same 200 m square viewed from the southwest, with height exaggerated 2.4 times. A dashed line bends at P, elevation 102.76 m, and descends towards the valley. Red connects 25 consecutive low points over 24 m. Section A–A′ crosses this stretch 66 m from P, where the modelled low is 94.81 m. GUGiK 2016.
+
+3. Sections
+The upper strip shows shaded terrain 30–90 m from P. Red dots run from 54 to 78 m, where sampling ended. The vertical line marks the 12 m cross-section plotted below, from A to A′. Its low point is 47 cm below the lower endpoint. This is a relative height in the model, not an excavated depth. The chart exaggerates height 3.2 times. GUGiK 2016.

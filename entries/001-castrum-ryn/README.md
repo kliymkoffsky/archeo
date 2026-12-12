@@ -1,5 +1,7 @@
 # Castrum Ryn? · Ryn Reszelski, Poland
 
+[Survey paper (PDF)](paper/ryn-reszelski.pdf) · [Location, relief and sections](paper/) · [Station data](paper/stations.csv)
+
 [Castle reconstruction and four-image post](post/README.md) · [Open the six-view fieldbook](fieldbook/index.html) · [Preview](fieldbook/preview.jpg) · [Posts](fieldbook/posts.txt) · [Data and processing](fieldbook/manifest.json)
 
 ### Earlier study

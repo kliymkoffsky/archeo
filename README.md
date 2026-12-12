@@ -4,7 +4,17 @@ A field notebook of historical places and open questions.
 
 [Indiana Jones](https://github.com/kits-software/indiana-jones) · [Research and image style](#research-and-image-style) · [Interactive fieldbooks](#interactive-fieldbooks)
 
-## [Where did Ryn Castle stand?](entries/001-castrum-ryn/post/README.md)
+## [Where did Ryn Castle stand?](entries/001-castrum-ryn/paper/)
+
+[Read the two-page survey note](entries/001-castrum-ryn/paper/ryn-reszelski.pdf) · [See the three figures](entries/001-castrum-ryn/paper/) · [Check the measurements](entries/001-castrum-ryn/paper/stations.csv)
+
+A 1351 charter names the castle. A modern elevation survey shows a hollow
+on one side of a bend east of the village. We can trace it for 24 m, but
+a field drain could also explain it. The castle’s location is still unknown.
+
+[![Oblique terrain model of the Ryn hillside with the 24 m run marked in red](entries/001-castrum-ryn/paper/02-terrain.png)](entries/001-castrum-ryn/paper/)
+
+### Earlier reconstruction
 
 [![Illustrative reconstruction of a timber castle above a stream in Warmia](entries/001-castrum-ryn/post/01-castrum-ryn.png)](entries/001-castrum-ryn/post/README.md)
 

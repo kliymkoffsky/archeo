@@ -1,0 +1,91 @@
+{
+  "schemaVersion": "1.0",
+  "disclosure": "public",
+  "title": "Ryn Reszelski • the bend above the valley",
+  "question": "Does the hollow follow both sides of the bend?",
+  "observation": "The photograph shows trees at a field edge. The terrain model shows an uneven slope.",
+  "alternative": "A field margin, drainage or slope erosion could create a similar hollow.",
+  "interpretation": "The two-arm guide is a visual estimate with about 10 m uncertainty. Its age and origin are unknown.",
+  "nextTest": "Compare field and drainage boundaries in independently dated maps.",
+  "accuracyNote": "One-metre contours depict terrain trends, not sub-metre accuracy under trees.",
+  "focus": [
+    185,
+    150
+  ],
+  "radiusM": 90,
+  "trace": [
+    [
+      208,
+      105.6
+    ],
+    [
+      185,
+      150
+    ],
+    [
+      249.2,
+      194.4
+    ]
+  ],
+  "section": [
+    [
+      185,
+      150
+    ],
+    [
+      265,
+      150
+    ]
+  ],
+  "sources": {
+    "photo": {
+      "role": "orthophoto",
+      "file": "ortho.png",
+      "sha256": "2c73a4217502a700eb7845ce53552f1dd117039332a22c19e13698526884ac0c",
+      "provider": "GUGiK, Poland",
+      "url": "https://opendata.geoportal.gov.pl/ortofotomapa/81423/81423_1374145_N-34-67-C-c-3-1.tif",
+      "acquiredAt": "2024-07-10",
+      "license": "Open for reuse, GUGiK national mapping resources",
+      "credit": "GUGiK, Poland · RGB 1374145",
+      "derivativeUseAuthorized": true,
+      "publicUseAuthorized": true,
+      "crs": "EPSG:2180",
+      "bounds": [
+        631810.5,
+        686020.5,
+        632210.5,
+        686420.5
+      ],
+      "size": [
+        1600,
+        1600
+      ],
+      "pixelM": 0.25
+    },
+    "terrain": {
+      "role": "terrain",
+      "file": "elevation.f32",
+      "sha256": "184855c0c2b02e4a36bd169ae8ea5839f6eba5e722d74d3deb7807c49b5b423b",
+      "provider": "GUGiK, Poland",
+      "url": "https://opendata.geoportal.gov.pl/NumDaneWys/NMT/65516/65516_703361_N-34-67-C-c-3-1.asc",
+      "acquiredAt": "2016-10-27",
+      "license": "Open for reuse, GUGiK national mapping resources",
+      "credit": "GUGiK, Poland · NMT 703361",
+      "derivativeUseAuthorized": true,
+      "publicUseAuthorized": true,
+      "crs": "EPSG:2180",
+      "bounds": [
+        631810.5,
+        686020.5,
+        632210.5,
+        686420.5
+      ],
+      "size": [
+        400,
+        400
+      ],
+      "pixelM": 1,
+      "verticalDatum": "PL-KRON86-NH"
+    }
+  }
+}
