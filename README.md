@@ -20,6 +20,17 @@ a field drain could also explain it. The castle’s location is still unknown.
 
 Castrum Ryn, 1351 · AI illustration. [Read the post and compare the terrain](entries/001-castrum-ryn/post/README.md). The site and architecture remain uncertain.
 
+## [Can we find a castle before we read the map?](studies/castle-search/)
+
+We fixed 24 terrain picks in Greater Poland before opening the heritage records.
+The fifth fell inside a registered stronghold. An old map calls its hollow
+*Alter Burggraben* — old castle ditch. Could this be the stronghold mentioned
+in a 1532 boundary record?
+
+[![The ring at Czerwona Wieś in two laser surveys](studies/castle-search/ground.png)](studies/castle-search/)
+
+[Read the paper](studies/castle-search/castle-search.pdf) · [Check the blind search](studies/castle-search/method.md) · [Castle Toot and the missed castle](studies/castle-search/english-check.md)
+
 ## Research and image style
 
 The [Indiana Jones plugin for Codex](https://github.com/kits-software/indiana-jones) helps researchers compare historical records with aerial photographs and elevation data. Its [research method](https://github.com/kits-software/indiana-jones#method) asks what else could explain each trace. At the proposed site, one arm of the bend follows a field boundary.

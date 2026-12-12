@@ -1,0 +1,80 @@
+{
+  "scope": "SO67NE, River Rea, England, Easting 365000–370000, Northing 275000–280000, British National Grid, 25 km²",
+  "freezeUTC": "2026-12-12T20:16:18.164057+00:00",
+  "originalTerrainFreezeSHA256": "ebce631f666c696d27d01bdcd6a6a5b03cc90f9f4e7f5a00b0ee3200b46d8807",
+  "rawRankListSHA256": "10dda7f22da3a55ffff4a5f1ee95cbd986bdd919fb80e33f07ca97e081f24252",
+  "sourceTileSHA256": "70d7f5ef14d572a465f454587b7929e957f21b7188ee6eaa7b9551517d57e3ad",
+  "originalScreenScriptSHA256": "c818c85f28ba50cf11f5c21ec114600549acd3c16d36e74ae539dfce16e522bd",
+  "terrainCoverage": {
+    "tile": "SO67NE",
+    "validNativeCells": 25000000,
+    "totalNativeCells": 25000000,
+    "nativeResolutionM": 1,
+    "screenResolutionM": 4,
+    "visualOverviewResolutionM": 2,
+    "rankedMoundPeaks": 48,
+    "rankedRingPeaks": 48,
+    "overlapBetweenListsPermitted": true,
+    "detectorBorderM": 64,
+    "visuallyReviewedQuadrants": 4,
+    "detailWindows": 12,
+    "frozenPriorityWindows": 4
+  },
+  "outcomes": [
+    {
+      "id": "A",
+      "preFreezeRank": 1,
+      "observed": "Steep-sided oval end of a valley spur, bounded on the field side by a curving scarp. Second highest radial mound score.",
+      "resolution": "Both the protected polygon and local record identify Castle Toot.",
+      "sourceIds": [
+        "EA",
+        "HER-A",
+        "NHLE"
+      ],
+      "decision": "recorded medieval motte, exclude",
+      "listEntry": 1012868
+    },
+    {
+      "id": "B",
+      "preFreezeRank": 2,
+      "observed": "Two concentric-looking, flat-topped lobes. Native elevation along the illustrated transect drops from 127.77 to 123.62 m in 13 m at the upper edge.",
+      "resolution": "A 1902 plan depicts the union workhouse. A 2018 official decision identifies the same land as the present caravan park. The doubtful Ronhill gazetteer entry has a separate approximate pin about 310 m east-southeast.",
+      "sourceIds": [
+        "EA",
+        "OS",
+        "B1902",
+        "PI",
+        "OSM",
+        "Gaz"
+      ],
+      "decision": "historic institutional and later reworked grounds. No independently dated medieval enclosure"
+    },
+    {
+      "id": "C",
+      "preFreezeRank": 3,
+      "observed": "Curving field edge meets a stream, with a second linear edge parallel to the lane. The measured profile falls 10.82 m over 149 m.",
+      "resolution": "The mid-century OS map labels Picklebatch and marks buildings, orchard symbols and boundaries within the terrain outline. Current vector mapping shows farmland next to domestic ground.",
+      "sourceIds": [
+        "EA",
+        "OS",
+        "OSM"
+      ],
+      "decision": "mapped settlement and boundaries on a descending slope. No defensible enclosure demonstrated"
+    },
+    {
+      "id": "D",
+      "preFreezeRank": 4,
+      "observed": "A sharply bounded, subrectangular terrace and surviving straight sides.",
+      "resolution": "The frozen point falls inside the scheduled area of Wall Town Roman fort. The county HER records excavated first- and second-century military phases and later civilian settlement.",
+      "sourceIds": [
+        "EA",
+        "HER-D",
+        "NHLE"
+      ],
+      "decision": "recorded Roman fort, exclude",
+      "listEntry": 1006282
+    }
+  ],
+  "missedRecovery": "The known central Castle Ditches did not reach the four-location shortlist. Its surviving earthworks are obscured by development.",
+  "nativeTractGeoTIFFURL": "https://data.source.coop/rebalance-earth/ea-dem/DTM/DEFLATE/SO67ne_DTM_1m.tif"
+}

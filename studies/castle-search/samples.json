@@ -1,0 +1,424 @@
+{
+  "matchedProposalRanks": [
+    5,
+    30,
+    138,
+    152,
+    269,
+    359
+  ],
+  "draws": 999,
+  "selectedPerList": 24,
+  "rankedListTiles": 11,
+  "comparisonUnits": "One count per 24-point draw. Entries are [one-based draw index, hit count]. Unlisted indices had zero hits.",
+  "gridNonzero": [
+    [
+      23,
+      1
+    ],
+    [
+      73,
+      1
+    ],
+    [
+      184,
+      1
+    ],
+    [
+      233,
+      1
+    ],
+    [
+      305,
+      1
+    ],
+    [
+      432,
+      1
+    ],
+    [
+      434,
+      1
+    ],
+    [
+      476,
+      1
+    ],
+    [
+      478,
+      1
+    ],
+    [
+      586,
+      1
+    ],
+    [
+      652,
+      1
+    ],
+    [
+      697,
+      1
+    ],
+    [
+      713,
+      1
+    ],
+    [
+      718,
+      1
+    ],
+    [
+      740,
+      1
+    ],
+    [
+      811,
+      1
+    ],
+    [
+      996,
+      1
+    ]
+  ],
+  "terrainNonzero": [
+    [
+      24,
+      1
+    ],
+    [
+      38,
+      1
+    ],
+    [
+      46,
+      1
+    ],
+    [
+      59,
+      1
+    ],
+    [
+      77,
+      1
+    ],
+    [
+      139,
+      1
+    ],
+    [
+      143,
+      1
+    ],
+    [
+      164,
+      1
+    ],
+    [
+      167,
+      1
+    ],
+    [
+      181,
+      1
+    ],
+    [
+      204,
+      1
+    ],
+    [
+      224,
+      1
+    ],
+    [
+      271,
+      1
+    ],
+    [
+      274,
+      1
+    ],
+    [
+      283,
+      1
+    ],
+    [
+      285,
+      1
+    ],
+    [
+      292,
+      1
+    ],
+    [
+      302,
+      1
+    ],
+    [
+      305,
+      1
+    ],
+    [
+      334,
+      1
+    ],
+    [
+      355,
+      1
+    ],
+    [
+      375,
+      2
+    ],
+    [
+      399,
+      1
+    ],
+    [
+      411,
+      1
+    ],
+    [
+      427,
+      1
+    ],
+    [
+      478,
+      1
+    ],
+    [
+      487,
+      1
+    ],
+    [
+      497,
+      1
+    ],
+    [
+      507,
+      1
+    ],
+    [
+      512,
+      1
+    ],
+    [
+      532,
+      1
+    ],
+    [
+      538,
+      1
+    ],
+    [
+      546,
+      1
+    ],
+    [
+      555,
+      1
+    ],
+    [
+      577,
+      1
+    ],
+    [
+      586,
+      1
+    ],
+    [
+      588,
+      1
+    ],
+    [
+      596,
+      1
+    ],
+    [
+      602,
+      1
+    ],
+    [
+      611,
+      1
+    ],
+    [
+      619,
+      1
+    ],
+    [
+      628,
+      1
+    ],
+    [
+      635,
+      1
+    ],
+    [
+      651,
+      1
+    ],
+    [
+      663,
+      1
+    ],
+    [
+      669,
+      1
+    ],
+    [
+      683,
+      1
+    ],
+    [
+      714,
+      1
+    ],
+    [
+      715,
+      1
+    ],
+    [
+      733,
+      1
+    ],
+    [
+      769,
+      1
+    ],
+    [
+      776,
+      1
+    ],
+    [
+      808,
+      1
+    ],
+    [
+      812,
+      1
+    ],
+    [
+      860,
+      1
+    ],
+    [
+      878,
+      1
+    ],
+    [
+      905,
+      1
+    ],
+    [
+      915,
+      1
+    ],
+    [
+      952,
+      1
+    ],
+    [
+      975,
+      1
+    ],
+    [
+      984,
+      1
+    ]
+  ],
+  "sampleSHA256": "d26ca9481542e290ed189f023a8ed3e34b1b5283a4beccdf7d65c6ed9bc1cb19",
+  "anonymousTiles": [
+    {
+      "available": 33,
+      "matching": 0,
+      "sampled": 0
+    },
+    {
+      "available": 34,
+      "matching": 0,
+      "sampled": 0
+    },
+    {
+      "available": 35,
+      "matching": 0,
+      "sampled": 0
+    },
+    {
+      "available": 35,
+      "matching": 0,
+      "sampled": 0
+    },
+    {
+      "available": 35,
+      "matching": 1,
+      "sampled": 0
+    },
+    {
+      "available": 36,
+      "matching": 1,
+      "sampled": 0
+    },
+    {
+      "available": 42,
+      "matching": 2,
+      "sampled": 0
+    },
+    {
+      "available": 34,
+      "matching": 1,
+      "sampled": 1
+    },
+    {
+      "available": 35,
+      "matching": 0,
+      "sampled": 1
+    },
+    {
+      "available": 42,
+      "matching": 0,
+      "sampled": 1
+    },
+    {
+      "available": 29,
+      "matching": 0,
+      "sampled": 2
+    },
+    {
+      "available": 31,
+      "matching": 0,
+      "sampled": 2
+    },
+    {
+      "available": 39,
+      "matching": 0,
+      "sampled": 2
+    },
+    {
+      "available": 40,
+      "matching": 0,
+      "sampled": 2
+    },
+    {
+      "available": 43,
+      "matching": 1,
+      "sampled": 2
+    },
+    {
+      "available": 44,
+      "matching": 0,
+      "sampled": 2
+    },
+    {
+      "available": 36,
+      "matching": 0,
+      "sampled": 3
+    },
+    {
+      "available": 40,
+      "matching": 0,
+      "sampled": 6
+    }
+  ],
+  "probabilityAnyWithinPool": 0.0745554
+}

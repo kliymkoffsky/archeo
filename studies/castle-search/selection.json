@@ -1,0 +1,238 @@
+{
+  "date": "2026-12-12",
+  "screen_area_km2": 288,
+  "tiles": 18,
+  "dimensions_km": [
+    24,
+    12
+  ],
+  "search_inset_m": 96,
+  "ranked_points": 663,
+  "selected": 24,
+  "match_distance_m": 50,
+  "siteClass": "grodzisko or fortified medieval residence",
+  "strictReference": {
+    "eligible": 0,
+    "result": "not evaluable"
+  },
+  "counting": "Both matched records refer to one place. A point is counted once, even when two geometries contain it.",
+  "result": {
+    "n_features": 13,
+    "top_24_at_50": 1,
+    "top_24_direct": 1,
+    "n_features_reached": 2,
+    "n_features_direct": 2,
+    "retained_pool_at_50": 6,
+    "retained_pool": 663,
+    "random_grid": {
+      "mean": 0.01701701701701702,
+      "at_least_observed": 17,
+      "passes": 999,
+      "plus_one": 0.018,
+      "frequencies": {
+        "0": 982,
+        "1": 17
+      }
+    },
+    "random_proposals": {
+      "mean": 0.062062062062062065,
+      "at_least_observed": 61,
+      "passes": 999,
+      "plus_one": 0.062,
+      "frequencies": {
+        "0": 938,
+        "1": 60,
+        "2": 1
+      }
+    }
+  },
+  "selected_rank": 5,
+  "recordNumbers": [
+    "NID_A_30_AR.22713",
+    "NID_E_30_AR.2805442"
+  ],
+  "predictions": [
+    {
+      "rank": 1,
+      "score": 0.600288,
+      "radius": 26,
+      "directMatch": false
+    },
+    {
+      "rank": 2,
+      "score": 0.488944,
+      "radius": 32,
+      "directMatch": false
+    },
+    {
+      "rank": 3,
+      "score": 0.486225,
+      "radius": 58,
+      "directMatch": false
+    },
+    {
+      "rank": 4,
+      "score": 0.474977,
+      "radius": 50,
+      "directMatch": false
+    },
+    {
+      "rank": 5,
+      "score": 0.468435,
+      "radius": 26,
+      "directMatch": true
+    },
+    {
+      "rank": 6,
+      "score": 0.465951,
+      "radius": 40,
+      "directMatch": false
+    },
+    {
+      "rank": 7,
+      "score": 0.445853,
+      "radius": 58,
+      "directMatch": false
+    },
+    {
+      "rank": 8,
+      "score": 0.445112,
+      "radius": 58,
+      "directMatch": false
+    },
+    {
+      "rank": 9,
+      "score": 0.442901,
+      "radius": 26,
+      "directMatch": false
+    },
+    {
+      "rank": 10,
+      "score": 0.442698,
+      "radius": 40,
+      "directMatch": false
+    },
+    {
+      "rank": 11,
+      "score": 0.442263,
+      "radius": 22,
+      "directMatch": false
+    },
+    {
+      "rank": 12,
+      "score": 0.439664,
+      "radius": 50,
+      "directMatch": false
+    },
+    {
+      "rank": 13,
+      "score": 0.439588,
+      "radius": 58,
+      "directMatch": false
+    },
+    {
+      "rank": 14,
+      "score": 0.431769,
+      "radius": 26,
+      "directMatch": false
+    },
+    {
+      "rank": 15,
+      "score": 0.427293,
+      "radius": 22,
+      "directMatch": false
+    },
+    {
+      "rank": 16,
+      "score": 0.426407,
+      "radius": 58,
+      "directMatch": false
+    },
+    {
+      "rank": 17,
+      "score": 0.426302,
+      "radius": 26,
+      "directMatch": false
+    },
+    {
+      "rank": 18,
+      "score": 0.423772,
+      "radius": 26,
+      "directMatch": false
+    },
+    {
+      "rank": 19,
+      "score": 0.423089,
+      "radius": 50,
+      "directMatch": false
+    },
+    {
+      "rank": 20,
+      "score": 0.411721,
+      "radius": 26,
+      "directMatch": false
+    },
+    {
+      "rank": 21,
+      "score": 0.406591,
+      "radius": 40,
+      "directMatch": false
+    },
+    {
+      "rank": 22,
+      "score": 0.403322,
+      "radius": 50,
+      "directMatch": false
+    },
+    {
+      "rank": 23,
+      "score": 0.401291,
+      "radius": 58,
+      "directMatch": false
+    },
+    {
+      "rank": 24,
+      "score": 0.400794,
+      "radius": 26,
+      "directMatch": false
+    }
+  ],
+  "extraDraw": {
+    "frozenPool": "ranks 25 through 48 inclusive",
+    "seed": "0xc4a3e852fd89199e",
+    "rank": 47,
+    "inPrimary": false
+  },
+  "design": {
+    "utc": "2026-12-12T22:43:02.825348+00:00",
+    "sha256": {
+      "preregister.md": "4202993753c5d8013eb4cf6b40bc7ac6bc33ada07df08079246c9b398fc06c4b",
+      "blind.py": "8d7e8a67a97146e9d449baeb8e11f4263c8ede2f3cbd419efb2e6e31771066b8",
+      "samples.py": "496b1b3c25ce0efdc8c55b4f283b5416afeaa3e64810741bc5d77d93d4015837"
+    }
+  },
+  "ranking": {
+    "utc": "2026-12-12T22:45:00.945348+00:00",
+    "sha256": {
+      "preregister.md": "4202993753c5d8013eb4cf6b40bc7ac6bc33ada07df08079246c9b398fc06c4b",
+      "blind.py": "8d7e8a67a97146e9d449baeb8e11f4263c8ede2f3cbd419efb2e6e31771066b8",
+      "samples.py": "496b1b3c25ce0efdc8c55b4f283b5416afeaa3e64810741bc5d77d93d4015837",
+      "zones.json": "9aab02bcc5218dbea69bd91b5994eafc0ef3d03035a6e1c16482bde0994c093e",
+      "top.json": "5b229e589739186fa3d573e8e7f466c6f2ab4307a2d37cb22b7d661ac4f43e4b",
+      "ranked.json": "dbf26ce93000eafe12f7be6e70fbc0053303f6983af721b6451a7294373c5eab",
+      "draws.json": "d26ca9481542e290ed189f023a8ed3e34b1b5283a4beccdf7d65c6ed9bc1cb19"
+    }
+  },
+  "beforeLabels": {
+    "utc": "2026-12-12T22:45:28.920070+00:00",
+    "earlier": "bf02eec876c5b36d0bc859830a2aaebc789921550e07fe5cdd2cc3a8652e8e1e",
+    "draw": "9d57529427685bac5917d9b5ab9806b752bc82dc105397c1dc6ef6f9a4a28e1a",
+    "notes": "36432cdc106b6abb1d1071285a0fab89353c68b0ca11f5549c95d08235389b78"
+  },
+  "register": {
+    "utc": "2026-12-12T22:49:58+00:00",
+    "sha256": "939c20eb0d6b387ed92a73c62bdfd2c16d1ea800837a36ad17c64d29728a4066"
+  },
+  "mapOpening": "2026-12-12T22:51:03.677700+00:00",
+  "sampleSeed": 12122026
+}
